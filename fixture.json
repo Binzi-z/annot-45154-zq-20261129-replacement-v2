@@ -1,0 +1,22 @@
+{
+  "owners": [
+    "public",
+    "private"
+  ],
+  "chunks": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "blockSizes": [
+    2,
+    3,
+    5
+  ],
+  "quota": 8
+}
